@@ -1,0 +1,17 @@
+---
+layout: default
+title: Projects
+lang: en
+permalink: /en/projects/
+head_extra: '<meta http-equiv="refresh" content="0; url=/en/#proyectos">'
+---
+{%- include i18n.html -%}
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow">{{ U.proyectos }}</p>
+    <h1 class="section-title">{{ U.redirigiendo }}</h1>
+    <ul class="simple-list">
+      {% for p in PR %}{% if p.wip or p.oculto %}{% continue %}{% endif %}<li><a class="link-arrow" href="{{ PB }}{{ p.slug }}/">{{ p.company }}: {{ p.name }} →</a></li>{% endfor %}
+    </ul>
+  </div>
+</section>

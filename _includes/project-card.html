@@ -4,7 +4,7 @@
 {%- endcomment -%}
 {%- assign p = include.project -%}
 {%- if p.wip -%}
-<article class="pcard is-wip" aria-label="{{ p.company }}: proyecto en progreso">
+<article class="pcard is-wip" aria-label="{{ p.company }}: {{ U.en_progreso }}">
   <div class="pcard-media">
     {% include project-media.html project=p size="card" %}
     <span class="pcard-wip">Work in progress</span>
@@ -25,9 +25,9 @@
   </div>
   <div class="pcard-body">
     <p class="pcard-kicker">{{ p.company }} · {{ p.category }}</p>
-    <h3 class="pcard-title"><a href="/proyectos/{{ p.slug }}/">{{ p.name }}</a></h3>
+    <h3 class="pcard-title"><a href="{{ PB }}{{ p.slug }}/">{{ p.name }}</a></h3>
     <p class="pcard-desc">{{ p.teaser }}</p>
-    <span class="pcard-more" aria-hidden="true">{{ site.data.home.proyectos.tarjeta_ver_proyecto }} →</span>
+    <span class="pcard-more" aria-hidden="true">{{ H.proyectos.tarjeta_ver_proyecto }} →</span>
   </div>
 </article>
 {%- endif -%}

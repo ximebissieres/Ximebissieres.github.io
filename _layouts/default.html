@@ -1,9 +1,10 @@
+{%- include i18n.html -%}
 <!doctype html>
-<html lang="es" class="no-js">
+<html lang="{{ L }}" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{%- assign seo = site.data.home.seo -%}
+{%- assign seo = H.seo -%}
 <title>{% if page.title %}{{ page.title }} · {% endif %}{{ seo.titulo }}</title>
 <meta name="description" content="{{ page.description | default: seo.descripcion | escape }}">
 <meta name="theme-color" content="#FFFCFA">
@@ -11,6 +12,10 @@
 <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}{{ seo.titulo }}">
 <meta property="og:description" content="{{ page.description | default: seo.descripcion | escape }}">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="{% if L == "en" %}en_US{% else %}es_CL{% endif %}">
+<link rel="alternate" hreflang="es" href="{{ site.url }}{{ URL_ES }}">
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ URL_EN }}">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ URL_ES }}">
 {{ page.head_extra }}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

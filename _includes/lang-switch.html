@@ -1,0 +1,5 @@
+{%- comment -%} Selector de idioma: enlaza a la misma página en el otro idioma. {%- endcomment -%}
+<div class="lang-switch{% if include.movil %} lang-switch--m{% endif %}" role="group" aria-label="{{ U.idioma }}">
+  <a href="{{ URL_ES }}" hreflang="es" lang="es" aria-label="{{ U.idioma_es }}"{% if L == "es" %} aria-current="true"{% endif %}>ES</a>
+  <a href="{{ URL_EN }}" hreflang="en" lang="en" aria-label="{{ U.idioma_en }}"{% if L == "en" %} aria-current="true"{% endif %}>EN</a>
+</div>

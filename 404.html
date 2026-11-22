@@ -3,14 +3,16 @@ layout: default
 title: Página no encontrada
 permalink: /404.html
 ---
+{%- include i18n.html -%}
 <section class="section not-found">
   <div class="wrap">
-    <p class="eyebrow">Error 404</p>
-    <h1 class="section-title">Esta página <em>no existe</em></h1>
-    <p class="lead">Puede que el enlace haya cambiado. Estos son los proyectos del portafolio:</p>
+    <p class="eyebrow">{{ U.no_encontrada_eyebrow }}</p>
+    <h1 class="section-title">{% include texto.html t=U.no_encontrada_titulo %}</h1>
+    <p class="lead">{{ U.no_encontrada_bajada }}</p>
     <ol class="project-grid compact">
-      {% for p in site.data.projects %}{% if p.oculto %}{% continue %}{% endif %}<li>{% include project-card.html project=p %}</li>{% endfor %}
+      {% for p in PR %}{% if p.oculto %}{% continue %}{% endif %}<li>{% include project-card.html project=p %}</li>{% endfor %}
     </ol>
-    <p><a class="btn primary" href="/">Ir al inicio <span class="arr" aria-hidden="true">→</span></a></p>
+    <p><a class="btn primary" href="{{ HOME }}">{{ U.ir_al_inicio }} <span class="arr" aria-hidden="true">→</span></a></p>
+    <p class="lead" lang="en">This page doesn’t exist. <a href="/en/">Go to the English version →</a></p>
   </div>
 </section>

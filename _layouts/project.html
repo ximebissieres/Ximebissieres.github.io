@@ -2,15 +2,16 @@
 layout: default
 body_class: is-project
 ---
-{%- assign p = site.data.projects | where: "slug", page.slug | first -%}
-{%- assign total = site.data.projects | size -%}
+{%- include i18n.html -%}
+{%- assign p = PR | where: "slug", page.slug | first -%}
+{%- assign total = PR | size -%}
 {%- assign next_index = p.order | modulo: total -%}
-{%- assign n = site.data.projects[next_index] -%}
-{%- for _k in (1..total) -%}{%- if n.wip or n.oculto -%}{%- assign next_index = next_index | plus: 1 | modulo: total -%}{%- assign n = site.data.projects[next_index] -%}{%- endif -%}{%- endfor -%}
+{%- assign n = PR[next_index] -%}
+{%- for _k in (1..total) -%}{%- if n.wip or n.oculto -%}{%- assign next_index = next_index | plus: 1 | modulo: total -%}{%- assign n = PR[next_index] -%}{%- endif -%}{%- endfor -%}
 <article class="case" aria-labelledby="case-title">
   <div class="wrap">
     <div class="case-top">
-      <a class="back" href="/#proyectos"><span class="arr" aria-hidden="true">←</span> Todos los proyectos</a>
+      <a class="back" href="{{ HOME }}#proyectos"><span class="arr" aria-hidden="true">←</span> {{ U.todos_los_proyectos }}</a>
     </div>
     {%- if p.hero %}
     <header class="case-hero case-hero--story">
@@ -71,19 +72,19 @@ body_class: is-project
   {%- comment -%} Navegación al siguiente caso: los datos salen de _data/projects.yml (company, name, cover, order). {%- endcomment -%}
   {%- capture n_num %}0{{ n.order }}{% endcapture -%}
   {%- capture n_total %}0{{ total }}{% endcapture -%}
-  <nav class="next-project" aria-label="Navegación entre proyectos">
+  <nav class="next-project" aria-label="{{ U.nav_proyectos }}">
     <div class="wrap">
-      <a class="next-card next-card--v2" href="/proyectos/{{ n.slug }}/">
+      <a class="next-card next-card--v2" href="{{ PB }}{{ n.slug }}/">
         {% include project-media.html project=n size="thumb" %}
         <span class="next-sep" aria-hidden="true"></span>
         <span class="next-text">
-          <span class="next-label">{{ n_num | slice: -2, 2 }} / Siguiente proyecto</span>
+          <span class="next-label">{{ n_num | slice: -2, 2 }} / {{ U.siguiente_proyecto }}</span>
           <span class="next-title">{{ n.company }}</span>
           <span class="next-sub">{{ n.name }}</span>
         </span>
-        <span class="next-cta"><span class="next-cta-t">Explorar <span class="arr" aria-hidden="true">→</span></span></span>
+        <span class="next-cta"><span class="next-cta-t">{{ U.explorar }} <span class="arr" aria-hidden="true">→</span></span></span>
       </a>
-      <a class="back next-all" href="/#proyectos"><span class="arr" aria-hidden="true">←</span> Todos los proyectos</a>
+      <a class="back next-all" href="{{ HOME }}#proyectos"><span class="arr" aria-hidden="true">←</span> {{ U.todos_los_proyectos }}</a>
     </div>
   </nav>
 </article>

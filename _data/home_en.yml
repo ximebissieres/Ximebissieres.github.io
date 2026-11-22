@@ -1,0 +1,89 @@
+# =============================================================================
+#  HOME TEXTS IN ENGLISH · Ximena Bissieres
+#  Same structure as _data/home.yml (Spanish). Edit only the text after ( : ).
+#  *text between asterisks* → pink brush highlight · " // " → line break (desktop)
+# =============================================================================
+
+seo:
+  titulo: "Ximena Bissieres · Product Designer"
+  descripcion: "Ximena Bissieres, Product Designer specializing in content and systems. Case studies from Monchis, LATAM Airlines and Santa Isabel."
+
+menu:
+  saltar_al_contenido: "Skip to content"
+  marca_iniciales: "X"
+  marca_iniciales_destacada: "b"
+  marca_nombre: "Ximena Bissieres"
+  marca_descripcion: "Ximena Bissieres, go to home"
+  inicio: "Home"
+  proyectos: "My projects"
+  ver_todos_los_proyectos: "See all projects"
+  enfoque: "My approach"
+  contacto: "Contact"
+  boton_movil_abrir: "Menu"
+  boton_movil_cerrar: "Close"
+  nombre_menu_lector: "Main"
+  nombre_menu_movil_lector: "Main (mobile)"
+
+hero:
+  etiqueta: "Xime Bissieres · Product Designer & AI Prototyper"
+  titulo: "I turn business challenges // into experiences where *design, // content and AI work together*"
+  bajada: ""
+  boton_principal: "See projects"
+  boton_secundario: "Contact"
+  foto: "/assets/foto.jpg"
+  foto_descripcion: "Ximena Bissieres working at her computer, smiling and wearing headphones"
+  foto_iniciales: "XB"
+  herramientas:
+    - "Figma"
+    - "Claude Code"
+    - "Notebook"
+    - "Maze"
+  sticker_linea_1: "Vibe"
+  sticker_linea_2: "Coding + UX"
+
+datos_rapidos:
+  - etiqueta: "Specialty"
+    texto: "Product Design focused on research, content and artificial intelligence."
+  - etiqueta: "Industries"
+    texto: "Banking, Retail, Healthcare, Airlines and Delivery."
+  - etiqueta: "Experience"
+    texto: "8+ years across UX Design, working with agile methodologies."
+  - etiqueta: "Focus"
+    texto: "AI integration and rapid prototyping to streamline workflows."
+
+proyectos:
+  etiqueta: "Featured projects"
+  titulo: "Every project has *a story to tell*"
+  bajada: "Different challenges, decisions and learnings that reflect how I understand problems and turn them into digital experiences."
+  tarjeta_ver_proyecto: "View project"
+
+enfoque:
+  etiqueta: "Before the first screen"
+  titulo: "Understand the problem. *Design the solution*"
+  bajada: "Good solutions start with good questions. I research, connect perspectives and turn what I learn into experiences that respond to the real needs of users and the business."
+  capacidades:
+    - nombre: "Research"
+      descripcion: "I research and test to uncover friction and opportunities that guide decisions."
+    - nombre: "Strategy"
+      descripcion: "I work with stakeholders to connect findings with business goals."
+    - nombre: "Design and content"
+      descripcion: "I turn findings into flows, interfaces and narratives that simplify experiences."
+    - nombre: "Impact"
+      descripcion: "I measure the impact of design through product outcomes and KPIs to drive continuous improvement."
+      destacada: true
+
+contacto:
+  etiqueta: "Contact"
+  titulo: "Shall we talk?"
+  bajada: "If my work speaks to you or you think I could add value to your team, I'd love to hear from you."
+  whatsapp: "+56 9 8189 4577"
+  boton_whatsapp: "WhatsApp"
+  email: "xime.bissieres@gmail.com"
+  boton_email: "Email"
+  boton_cv: "View my résumé"
+  cv_pdf: "/assets/cv/Ximena-Bissieres-CV.pdf"
+  cv_enlace_alternativo: "https://drive.google.com/file/d/1nrHjRSnpFOwwXJnKw0vn-z2yrDg4grrt/view"
+
+pie:
+  izquierda: "Made with ♥ by Ximenita Bissieres"
+  derecha: "Product Designer · Research & Content"

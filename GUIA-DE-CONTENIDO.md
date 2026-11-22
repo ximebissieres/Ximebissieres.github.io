@@ -175,3 +175,19 @@ Cada proyecto es un bloque que empieza con `- slug:`. Estos datos se comparten e
 
 - **El desarrollo de cada case study** (contexto, rol, decisiones, resultados) está en `proyectos/monchis.html`, `proyectos/latam.html`, `proyectos/santa-isabel.html` y `proyectos/paris.html`. Se puede editar desde GitHub con el mismo lápiz, buscando el texto y cambiándolo, pero contiene HTML: cambia solo las palabras y deja intactos los símbolos `<` `>`.
 - **Diseño, colores y tipografía** (`assets/styles.css`) e **interacciones** (`assets/main.js`) no contienen textos de la Home.
+
+## Versión en inglés
+
+El sitio tiene dos idiomas. El selector **ES / EN** del header lleva a la misma página en el otro idioma.
+
+| Qué | Español | Inglés |
+|---|---|---|
+| Textos de la home, menú y pie | `_data/home.yml` | `_data/home_en.yml` |
+| Tarjetas y datos de proyectos | `_data/projects.yml` | `_data/projects_en.yml` |
+| Páginas de cada caso | `proyectos/*.html` | `en/projects/*.html` |
+| Textos fijos de las plantillas («Siguiente proyecto», «Paso»…) | `_data/ui.yml` → `es:` | `_data/ui.yml` → `en:` |
+
+- Las direcciones son `/proyectos/<caso>/` en español y `/en/projects/<caso>/` en inglés.
+- Si cambias un texto en un idioma, cambia también el otro para que sigan iguales.
+- Las imágenes, el orden y las marcas `wip: true` u `oculto: true` deben coincidir en `projects.yml` y `projects_en.yml`.
+- El CV enlazado en inglés es el mismo PDF en español (`cv_pdf` en `home_en.yml`); si tienes una versión en inglés, súbela y cambia esa línea.

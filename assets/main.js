@@ -530,3 +530,13 @@
   }, { rootMargin: '0px 0px -10% 0px', threshold: 0.5 });
   vals.forEach(function (el) { io.observe(el); });
 })();
+
+/* ---------- Selector de idioma: conserva la sección (#ancla) al cambiar ----------
+   Las anclas son las mismas en español e inglés, así que se mantiene la posición. */
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.lang-switch a'), function (a) {
+    a.addEventListener('click', function () {
+      if (location.hash) a.setAttribute('href', a.getAttribute('href').split('#')[0] + location.hash);
+    });
+  });
+})();

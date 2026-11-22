@@ -1,16 +1,16 @@
 {%- comment -%} Menú superior. Textos: _data/home.yml → menu. Proyectos: _data/projects.yml {%- endcomment -%}
-{%- assign m = site.data.home.menu -%}
+{%- assign m = H.menu -%}
 <a class="skip" href="#contenido">{{ m.saltar_al_contenido }}</a>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="/" aria-label="{{ m.marca_descripcion | escape }}">
+    <a class="brand" href="{{ HOME }}" aria-label="{{ m.marca_descripcion | escape }}">
       <span class="brand-mark" aria-hidden="true">{{ m.marca_iniciales }}<span style="color:#A66B7B">{{ m.marca_iniciales_destacada }}</span></span>
       <span class="brand-name">{{ m.marca_nombre }}</span>
     </a>
 
     <nav class="nav" aria-label="{{ m.nombre_menu_lector | escape }}">
       <ul class="nav-list">
-        <li><a class="nav-link" href="/" data-nav="inicio">{{ m.inicio }}</a></li>
+        <li><a class="nav-link" href="{{ HOME }}" data-nav="inicio">{{ m.inicio }}</a></li>
         <li class="has-menu">
           <button class="nav-link nav-trigger{% if page.slug %} is-active{% endif %}" type="button" aria-expanded="false" aria-controls="menu-proyectos" data-nav="proyectos">
             {{ m.proyectos }}
@@ -18,9 +18,9 @@
           </button>
           <div class="menu" id="menu-proyectos" hidden>
             <ul class="menu-list">
-              {% for p in site.data.projects %}{% if p.wip or p.oculto %}{% continue %}{% endif %}
+              {% for p in PR %}{% if p.wip or p.oculto %}{% continue %}{% endif %}
               <li>
-                <a class="menu-item" href="/proyectos/{{ p.slug }}/"{% if page.slug == p.slug %} aria-current="page"{% endif %}>
+                <a class="menu-item" href="{{ PB }}{{ p.slug }}/"{% if page.slug == p.slug %} aria-current="page"{% endif %}>
                   <span class="menu-n" aria-hidden="true">0{{ p.order }}</span>
                   <span class="menu-text"><b>{{ p.company }}</b><span>{{ p.menu }}</span></span>
                   <span class="menu-arr" aria-hidden="true">→</span>
@@ -28,13 +28,15 @@
               </li>
               {% endfor %}
             </ul>
-            <a class="menu-all" href="/#proyectos">{{ m.ver_todos_los_proyectos }}</a>
+            <a class="menu-all" href="{{ HOME }}#proyectos">{{ m.ver_todos_los_proyectos }}</a>
           </div>
         </li>
-        <li><a class="nav-link" href="/#enfoque" data-nav="enfoque">{{ m.enfoque }}</a></li>
-        <li><a class="nav-link" href="/#contacto" data-nav="contacto">{{ m.contacto }}</a></li>
+        <li><a class="nav-link" href="{{ HOME }}#enfoque" data-nav="enfoque">{{ m.enfoque }}</a></li>
+        <li><a class="nav-link" href="{{ HOME }}#contacto" data-nav="contacto">{{ m.contacto }}</a></li>
       </ul>
     </nav>
+
+    {% include lang-switch.html %}
 
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-label-open="{{ m.boton_movil_abrir | escape }}" data-label-close="{{ m.boton_movil_cerrar | escape }}">
       <span class="menu-toggle-label">{{ m.boton_movil_abrir }}</span>
@@ -44,16 +46,16 @@
 
   <div class="mobile-menu" id="mobile-menu" hidden>
     <nav class="wrap" aria-label="{{ m.nombre_menu_movil_lector | escape }}">
-      <a class="m-link{% if page.url == '/' %} is-active{% endif %}" href="/"{% if page.url == '/' %} aria-current="page"{% endif %}><span class="m-txt">{{ m.inicio }}</span></a>
+      <a class="m-link{% if page.url == HOME %} is-active{% endif %}" href="{{ HOME }}"{% if page.url == HOME %} aria-current="page"{% endif %}><span class="m-txt">{{ m.inicio }}</span></a>
       <p class="m-group eyebrow">{{ m.proyectos }}</p>
       <ul class="m-projects">
-        {% for p in site.data.projects %}{% if p.wip or p.oculto %}{% continue %}{% endif %}
-        <li><a class="m-project" href="/proyectos/{{ p.slug }}/"{% if page.slug == p.slug %} aria-current="page"{% endif %}><span class="menu-n" aria-hidden="true">0{{ p.order }}</span><span class="menu-text"><b>{{ p.company }}</b><span>{{ p.menu }}</span></span></a></li>
+        {% for p in PR %}{% if p.wip or p.oculto %}{% continue %}{% endif %}
+        <li><a class="m-project" href="{{ PB }}{{ p.slug }}/"{% if page.slug == p.slug %} aria-current="page"{% endif %}><span class="menu-n" aria-hidden="true">0{{ p.order }}</span><span class="menu-text"><b>{{ p.company }}</b><span>{{ p.menu }}</span></span></a></li>
         {% endfor %}
       </ul>
-      <a class="m-link m-all" href="/#proyectos">{{ m.ver_todos_los_proyectos }}</a>
-      <a class="m-link" href="/#enfoque"><span class="m-txt">{{ m.enfoque }}</span></a>
-      <a class="m-link" href="/#contacto"><span class="m-txt">{{ m.contacto }}</span></a>
+      <a class="m-link m-all" href="{{ HOME }}#proyectos">{{ m.ver_todos_los_proyectos }}</a>
+      <a class="m-link" href="{{ HOME }}#enfoque"><span class="m-txt">{{ m.enfoque }}</span></a>
+      <a class="m-link" href="{{ HOME }}#contacto"><span class="m-txt">{{ m.contacto }}</span></a>
     </nav>
   </div>
 </header>

@@ -1,0 +1,115 @@
+# =============================================================================
+#  PROJECTS IN ENGLISH · Same structure as _data/projects.yml (Spanish).
+#  Visual data (images, sizes, order, wip/oculto) must match the Spanish file:
+#  if you change an image or flag there, change it here too.
+# =============================================================================
+- slug: monchis
+  category: Delivery App
+  teaser: A checkout that helps people complete their purchase, without adding friction.
+  order: 1
+  company: Monchis
+  sector: Delivery App · Paraguay
+  name: Pay without surprises
+  menu: Checkout
+  title_html: How we redesigned the checkout to bring clarity and control *without adding friction* to the purchase
+  cover: illustration
+  card_cover: /assets/img/monchis-logo.webp
+  card_cover_alt: Monchis logo on a red background
+  hero:
+    titulo: A checkout to pay, // *not to start over*
+    bajada: At Monchis, orders could be delivered, picked up in store or scheduled. Redesigning the checkout meant adapting it to each scenario, simplifying decisions and keeping the focus on completing the order.
+    composicion:
+      ancho: 1659
+      alto: 1158
+      alt: 'New Monchis checkout on an iPhone, with three highlighted components: suggested tip, payment method with applied coupons, and order summary with discounts and total to pay'
+      capas:
+      - src: /assets/img/monchis-hero-telefono.webp
+        x: 671
+        y: 20
+        ancho: 543
+        alto: 1118
+        prof: -6
+      - src: /assets/img/monchis-hero-resumen.webp
+        x: 1022
+        y: 373
+        ancho: 617
+        alto: 660
+        prof: 16
+      - src: /assets/img/monchis-hero-pago.webp
+        x: 263
+        y: 388
+        ancho: 573
+        alto: 521
+        prof: 20
+      - src: /assets/img/monchis-hero-propina.webp
+        x: 20
+        y: 138
+        ancho: 487
+        alto: 287
+        prof: 26
+    ocultar_imagen: true
+    pantallas:
+    - imagen: /assets/img/monchis-checkout-envio-v2.webp
+      alt: 'Monchis checkout for home delivery: map to choose the exact drop-off point, address, estimated time of 30 to 60 minutes, order details, suggested tip of Gs. 2,000, the start of “¿Cómo querés pagar?” (How do you want to pay?) and a fixed footer with the total and the Finalizar pedido (Place order) button'
+      etiqueta: Home delivery
+      ancho: 923
+      alto: 2000
+    - imagen: /assets/img/monchis-checkout-retiro.webp
+      alt: 'Monchis checkout for store pickup: store location, the notice “Recordá retirar tu pedido cuando esté listo” (Remember to pick up your order when it’s ready), pickup time, payment method and a fixed footer with the total and the Finalizar pedido (Place order) button'
+      etiqueta: Store pickup
+      ancho: 923
+      alto: 2000
+    - imagen: /assets/img/monchis-checkout-agendado-v2.webp
+      alt: 'Monchis checkout for a scheduled order on Monday, October 18, from 8:00 to 9:00: map to choose the exact drop-off point, address, order details, suggested tip of Gs. 2,000 and a fixed footer with the total and the Finalizar pedido (Place order) button'
+      etiqueta: Scheduled order
+      ancho: 923
+      alto: 2000
+- slug: latam
+  category: Airline
+  teaser: Flights, hotels and packages in one landing, without sidelining flights.
+  order: 2
+  company: LATAM Airlines
+  sector: Airline · Web
+  name: Multi-product landing
+  menu: Multi-product landing
+  title_html: From a flights landing page to a *multi-product* experience
+  cover: /assets/img/latam-landing.webp
+  cover_alt: Redesigned LATAM deals landing page, with featured destinations and prices
+  cover_position: 50% 0%
+  card_cover: /assets/img/latam-logo.webp
+  card_cover_alt: LATAM Airlines logo on a dark blue background
+  hero_layout: navegador
+- slug: santa-isabel
+  wip: true
+  category: Supermarket
+  teaser: An app with its own identity, designed from research.
+  order: 3
+  company: Santa Isabel
+  sector: Cencosud · App
+  name: App redesign
+  menu: App redesign
+  title_html: Giving *its own identity* to an app that was a copy of another
+  cover: /assets/img/santa-isabel-propuesta.webp
+  cover_alt: Screens from the Santa Isabel app proposal, from sign-in to payment
+  cover_position: 50% 50%
+  card_cover: /assets/img/santa-isabel-logo.webp
+  card_cover_alt: Santa Isabel logo on a red background
+  hero:
+    titulo: Giving *its own identity* // to an app that was // a copy of another
+    imagen_pendiente: Image coming soon
+    ocultar_imagen: true
+- slug: paris
+  oculto: true
+  category: Sellers
+  teaser: A voice and tone guide that any team can apply.
+  order: 4
+  company: Paris Marketplace
+  sector: Cencosud · Sellers
+  name: Voice and tone system
+  menu: Voice and tone
+  title_html: A voice and tone system so every team *speaks the same way* to sellers
+  cover: /assets/img/paris-portada.webp
+  cover_alt: Paris Marketplace cover
+  cover_position: 50% 50%
+  card_cover: /assets/img/paris-logo.webp
+  card_cover_alt: Paris logo on a blue background

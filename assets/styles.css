@@ -3187,3 +3187,19 @@ html.brush-js .imp-kpi .imp-fig { transition: background-size 1s var(--ease) cal
 .si-persona .si-persona-mot { margin: 0 -.12em 2px; }
 /* Santa Isabel: sin tachado fuera de los títulos */
 .si-persona-mot { background: none !important; padding: 0; margin: 0; color: var(--muted); }
+
+/* ==========================================================================
+   Selector de idioma (ES / EN): mono, compacto; el activo lleva el trazo de pincel
+   ========================================================================== */
+.lang-switch { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); flex: none; }
+.lang-switch a { position: relative; isolation: isolate; display: inline-grid; place-items: center; min-width: 36px; min-height: 30px; padding: 0 8px; border-radius: 999px;
+  font: 500 .74rem/1 var(--mono); letter-spacing: .04em; color: var(--muted); text-decoration: none; transition: color .25s var(--ease); }
+.lang-switch a::after { content: ""; position: absolute; inset: 7px 5px; z-index: -1; background: var(--brush-svg) center / 100% 100% no-repeat; transform: scaleX(0); transform-origin: left; transition: transform .4s var(--ease); }
+.lang-switch a[aria-current="true"] { color: var(--ink); }
+.lang-switch a[aria-current="true"]::after { transform: scaleX(1); }
+@media (hover: hover) { .lang-switch a:not([aria-current]):hover { color: var(--ink); } }
+.lang-switch a:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.site-header .header-inner > .lang-switch { margin-left: 4px; }
+.lang-switch--m { margin-top: 18px; }
+@media (max-width: 819px) { .site-header .header-inner > .lang-switch { margin-left: auto; } }
+@media (prefers-reduced-motion: reduce) { .lang-switch a::after { transition: none; } }

@@ -1,0 +1,209 @@
+---
+layout: project
+body_class: is-project
+slug: monchis
+title: Monchis · Checkout redesign
+lang: en
+permalink: /en/projects/monchis/
+description: How we redesigned the Monchis checkout so people could confirm their order with confidence across deliveries, pickups and scheduled orders.
+summary: 'At Monchis, orders could be delivered, picked up in store or scheduled. Redesigning the checkout meant adapting it to each scenario, simplifying decisions and keeping the focus on completing the order.'
+---
+{%- comment -%}
+  Caso Monchis · Rediseño del checkout. Fuentes: PRD User App | Checkout y
+  PRD User App | Rediseño Direcciones. Los datos sin respaldo (métricas,
+  hallazgos, pantallas, alcance publicado) NO se publican: están en
+  MONCHIS_CHECKOUT_PENDIENTES.md. Estados: solo cupones (en producción) y
+  propinas (en desarrollo, no publicada) están confirmados.
+{%- endcomment -%}
+<section class="overview" aria-label="Case summary">
+  <div><h2>The challenge</h2><p>Answer people’s questions at the most critical moment for conversion, without turning the checkout into another setup step, and keep the focus on completing the order.</p></div>
+  <div><h2>My role</h2><p>Product and content design: flows, information architecture, interaction criteria and microcopy, together with Product, UI and Service Design.</p></div>
+  <div><h2>Process</h2><p>Analysis of product data and needs, use cases, solution design and iteration based on research findings.</p></div>
+  <div><h2>Impact</h2><p>The improvements we shipped helped reduce complaints and streamline deliveries, with positive results for operations and the experience.</p></div>
+</section>
+
+<div class="case-body">
+  <nav class="toc" aria-label="Case stages"><p class="eyebrow">Project journey</p><ol></ol></nav>
+  <div class="chapters">
+
+    <section class="chapter chapter--explorer" id="desafio" data-title="The challenge">
+      <header class="chapter-head"><p class="eyebrow">The challenge</p><h2 class="chapter-title">The last step of the order left <em>more doubts than certainty</em></h2></header>
+      <p class="ex-intro">Before confirming an order, the checkout left questions unanswered: where and when it would arrive, what it included, how much the person would end up paying and which benefits they could use. On top of that came a new business need: adding tips for delivery drivers.</p>
+
+      <div class="explorer" data-explorer>
+        <figure class="ex-visual">
+          <figcaption class="ex-title">Checkout as is</figcaption>
+          <div class="ex-phone">
+            <div class="ex-screen">
+              <img src="/assets/img/monchis-checkout-anterior-mockup.webp" alt="Previous Monchis checkout, “Pagar y pedir” (Pay and order): address at the top, cost breakdown, payment method, coupons shown only as amounts, billing details and the Finalizar orden (Place order) button" width="542" height="1116" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </figure>
+
+        <div class="ex-side">
+          <h3 class="ex-title ex-title--side">Evidence of the problem</h3>
+          <div class="ex-tabs" role="tablist" aria-label="Dimensions of the challenge">
+            <button type="button" role="tab" id="ex-tab-1" aria-controls="ex-p-1" aria-selected="true" data-go="op"><svg class="ex-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>Operations</button>
+            <button type="button" role="tab" id="ex-tab-2" aria-controls="ex-p-2" aria-selected="false" tabindex="-1" data-go="exp"><svg class="ex-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6.5" y="2.8" width="11" height="18.4" rx="2.6"/><path d="M10 6h4M9.5 11h5M9.5 14.5h3.5"/></svg>Experience</button>
+            <button type="button" role="tab" id="ex-tab-3" aria-controls="ex-p-3" aria-selected="false" tabindex="-1" data-go="neg" class="is-absent"><svg class="ex-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19h16"/><path d="M6.5 15.5v-4M11 15.5V8M15.5 15.5v-6M20 5l-4.5 4.5L12 6.5 6.5 11"/></svg>Business</button>
+          </div>
+
+          <div class="ex-panels">
+            <section class="ex-panel ex-panel--op" role="tabpanel" id="ex-p-1" aria-labelledby="ex-tab-1" tabindex="0">
+              <div class="ex-op-text">
+                <h3>An address wasn’t enough</h3>
+                <p>In Paraguay, addresses usually rely on street intersections and nearby landmarks. When that information was imprecise, drivers and users had to coordinate through calls, WhatsApp or shared locations to find each other. This delayed deliveries and hurt operational efficiency.</p>
+                <p class="ex-kicker ex-kicker--mono">Problemas identificados</p>
+                <ul class="ex-list">
+                  <li>Slower deliveries and lower on-time performance from drivers.</li>
+                  <li>More complaints to the Contact Center about location issues.</li>
+                  <li>Undelivered orders and cancellations, with higher operating costs.</li>
+                </ul>
+              </div>
+              <figure class="ex-chat">
+                <div class="ex-chat-phone"><img src="/assets/img/monchis-whatsapp-ejemplo.webp" alt="WhatsApp chat between a driver and a customer, with anonymized data: a call, messages asking for the location, a Google Maps link and a blurred photo of the building front" width="849" height="1851" loading="lazy" decoding="async"></div>
+                <figcaption>Real context</figcaption>
+              </figure>
+            </section>
+
+            <section class="ex-panel" role="tabpanel" id="ex-p-2" aria-labelledby="ex-tab-2" tabindex="0">
+              <h3>Confirming the order lacked clarity</h3>
+              <p>The checkout wasn’t clear enough to confirm the order. It didn’t show which products were being bought, their add-ons and prices, or a breakdown of the charges. Coupons lacked context too: it wasn’t clear which ones were applied, what discounts they offered or what their terms were.</p>
+              <p class="ex-kicker ex-kicker--mono">Problemas identificados</p>
+              <ul class="ex-list">
+                <li class="is-absent">Incomplete information about products and add-ons. <span>didn’t exist</span></li>
+                <li>Charges with no clear hierarchy or easy-to-read breakdown.</li>
+                <li>Coupons without enough context about how they applied, their benefits and terms.</li>
+                <li>Uncertainty before paying, at a critical stage for completing the order.</li>
+              </ul>
+            </section>
+
+            <section class="ex-panel" role="tabpanel" id="ex-p-3" aria-labelledby="ex-tab-3" tabindex="0">
+              <h3>Recognizing the service was an opportunity</h3>
+              <p>Monchis didn’t let people leave tips in the app. This limited their ability to reward drivers for their work and left the business without a tool to strengthen its value proposition and to attract and retain drivers. The challenge was to add this benefit without adding friction at the moment of paying.</p>
+              <p class="ex-kicker ex-kicker--mono">Problemas identificados</p>
+              <ul class="ex-list">
+                <li class="is-absent">No option to tip inside the app. <span>didn’t exist</span></li>
+                <li>Less competitive than platforms that already offered it.</li>
+                <li>A missed opportunity to generate extra income for drivers.</li>
+                <li>The need to encourage tipping without compromising the payment experience.</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <div class="ex-close">
+        <p>The key was to simplify the experience through the story it told.</p>
+      </div>
+    </section>
+
+    <section class="chapter" id="decisiones" data-title="The decisions">
+      <header class="chapter-head"><p class="eyebrow">The decisions</p><h2 class="chapter-title">Prioritize completing the order, <em>not multiplying decisions</em></h2></header>
+      <p class="lead">By this point, people had already made the main decisions about their order. In this last step, they needed to review what mattered, fix what was critical and pay. This approach translated into 3 design principles.</p>
+      <div class="crit-carousel" data-carousel aria-roledescription="carousel" aria-label="Design criteria">
+        <div class="cc-nav">
+          <div class="cc-tabs" role="tablist" aria-label="Criteria">
+            <button type="button" role="tab" id="cc-t1" aria-controls="cc-s1" aria-selected="true"><span>01</span>Give control</button>
+            <button type="button" role="tab" id="cc-t2" aria-controls="cc-s2" aria-selected="false" tabindex="-1"><span>02</span>Give clarity</button>
+            <button type="button" role="tab" id="cc-t3" aria-controls="cc-s3" aria-selected="false" tabindex="-1"><span>03</span>Transparency</button>
+          </div>
+          <div class="cc-arrows">
+            <button type="button" class="cc-prev" aria-label="Previous criterion">←</button>
+            <button type="button" class="cc-next" aria-label="Next criterion">→</button>
+          </div>
+        </div>
+      <div class="crits">
+        <article class="crit" id="cc-s1" role="tabpanel" aria-labelledby="cc-t1" aria-roledescription="diapositiva">
+          <div class="crit-text">
+            <h3>More control, less friction</h3>
+            <p>To prevent delivery errors, we let people <strong>adjust the exact drop-off point within a 50-meter radius</strong>. We also <strong>brought the Home alert into the checkout</strong>, warning when the person’s location doesn’t match the selected delivery address. If they needed to change it, <strong>they could only choose from the addresses they had already saved that the store delivers to</strong>. This way, we made the necessary corrections easy <strong>without opening new settings or losing focus on completing the order</strong>.</p>
+          </div>
+          <div class="crit-visual is-play is-phones">
+            <figure class="comp"><img src="/assets/img/monchis-mockup-pin-v2.webp" alt="Mockup of the Punto de entrega (Drop-off point) screen: centered pin, a bubble reading “Tu pedido va a llegar a” (Your order will arrive at) with the address, and the hint “Movete en el mapa para cambiar tu punto de entrega” (Move the map to change your drop-off point)" width="973" height="1148" loading="lazy" decoding="async"></figure>
+            <figure class="comp"><img src="/assets/img/monchis-mockup-alerta.webp" alt="Checkout mockup: “McDonald’s · 5 productos” header, a map with “Elegí el punto exacto de entrega” (Choose the exact drop-off point), delivery information with the Home address, a Cambiar (Change) button and the alert “¡Estás lejos de esta ubicación! ¿Es para alguien más?” (You’re far from this location! Is it for someone else?)" width="973" height="1148" loading="lazy" decoding="async"></figure>
+            <figure class="comp"><img src="/assets/img/monchis-mockup-direcciones.webp" alt="Mockup of the Mis direcciones (My addresses) screen: header, the notice “Solo podés elegir entre tus direcciones guardadas con cobertura para este local” (You can only choose from your saved addresses this store delivers to) and three saved addresses" width="973" height="1148" loading="lazy" decoding="async"></figure>
+          </div>
+        </article>
+        <article class="crit" id="cc-s2" role="tabpanel" aria-labelledby="cc-t2" aria-roledescription="diapositiva">
+          <div class="crit-text">
+            <h3>Give clarity <em>without losing focus</em></h3>
+            <p>We reorganized the information to <strong>put payment methods front and center</strong>, so that <strong>choosing how to pay was the only decision needed</strong> at this stage. We grouped <strong>payments and coupons in a single block</strong>, making available benefits and their terms visible. We also structured the summary to clearly separate products, discounts, tips and delivery costs, <strong>keeping the total and the “Place order” button always visible</strong>.</p>
+          </div>
+          <div class="crit-visual is-trio" aria-label="Screens of the redesigned checkout">
+            <figure class="trio-ph"><img src="/assets/img/monchis-claridad-pago.webp" alt="Checkout: order details, suggested tip and “¿Cómo querés pagar?” (How do you want to pay?) with cash, a ueno cashback and the “Envío gratis” (Free delivery) and “Gs. 10.000” coupons applied" width="542" height="1116" loading="lazy" decoding="async"></figure>
+            <figure class="trio-ph"><img src="/assets/img/monchis-claridad-cupones.webp" alt="Coupons screen: a field to validate a code, an active “Envío gratis” (Free delivery) coupon, a Gs. 8,000 coupon to activate and coupons that don’t apply to the order, with their minimum purchase and expiry date" width="542" height="1116" loading="lazy" decoding="async"></figure>
+            <figure class="trio-ph"><img src="/assets/img/monchis-claridad-resumen.webp" alt="Checkout: applied coupons, an invitation to Monchis+ and the summary with products, promotions, coupons, tip, free delivery and total to pay" width="542" height="1116" loading="lazy" decoding="async"></figure>
+          </div>
+        </article>
+        <article class="crit crit--stack crit--tips" id="cc-s3" role="tabpanel" aria-labelledby="cc-t3" aria-roledescription="diapositiva">
+          <div class="crit-text">
+            <h3>Suggest tips transparently</h3>
+            <p>The business required <strong>a tip amount to be preselected</strong>, so our challenge was to <strong>avoid manipulative patterns and keep the decision in users’ hands</strong>. Alongside this requirement came <strong>the findings from the discovery run by Service Design</strong>, which helped us iterate on the proposal, <strong>balancing business needs with a clearer, more transparent experience</strong>.</p>
+          </div>
+          <div class="co-stage">
+            <figure class="co-side co-before">
+              <figcaption class="co-head">Tested proposal</figcaption>
+              <svg class="co-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polyline class="co-ln" data-k="1" points="52.30,29.82 46.00,29.82 44.00,26.00 42.00,26.00"/><polyline class="co-ln" data-k="2" points="52.30,37.06 46.00,37.06 44.00,46.00 42.00,46.00"/><polyline class="co-ln" data-k="3" points="52.30,45.25 46.00,45.25 44.00,66.00 42.00,66.00"/></svg>
+              <div class="co-phone" style="left:50%"><img src="/assets/img/monchis-propinas-testeada.webp" alt="Tested proposal: “Agradecé a tu delivery con una propina” (Thank your driver with a tip), 0%, 5% and 10% options with their amount in guaraníes, an editable amount and the message “¡Tu driver se queda con el 100 % que le dejes!” (Your driver keeps 100% of what you leave!)" width="542" height="1116" loading="lazy" decoding="async"><span class="co-dot" data-k="1" style="left:5.0%;top:20.9%" aria-hidden="true">1</span><span class="co-dot" data-k="2" style="left:5.0%;top:29.4%" aria-hidden="true">2</span><span class="co-dot" data-k="3" style="left:5.0%;top:39.0%" aria-hidden="true">3</span></div>
+              <ol class="co-list"><li class="co" data-k="1" style="--x:2%;--y:26%;--w:40%"><span class="co-n">01</span><b>It read like a charge</b><span class="co-t">“Thank your driver” didn’t say why to tip.</span></li><li class="co" data-k="2" style="--x:2%;--y:46%;--w:40%"><span class="co-n">02</span><b>Percentages</b><span class="co-t">They forced people to do the math.</span></li><li class="co" data-k="3" style="--x:2%;--y:66%;--w:40%"><span class="co-n">03</span><b>An imprecise promise</b><span class="co-t">“100%” ignored tax obligations.</span></li></ol>
+            </figure>
+            <span class="co-arrow" aria-hidden="true">→</span>
+            <figure class="co-side co-after">
+              <figcaption class="co-head">Final solution</figcaption>
+              <svg class="co-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polyline class="co-ln" data-k="1" points="45.26,37.83 53.00,37.83 55.00,20.00 57.00,20.00"/><polyline class="co-ln" data-k="2" points="45.26,41.07 53.00,41.07 55.00,38.00 57.00,38.00"/><polyline class="co-ln" data-k="3" points="46.50,46.36 53.00,46.36 55.00,56.00 57.00,56.00"/><polyline class="co-ln" data-k="4" points="31.23,49.77 53.00,49.77 55.00,74.00 57.00,74.00"/></svg>
+              <div class="co-phone" style="left:4%"><img src="/assets/img/monchis-propinas-final.webp" alt="Final solution: a “Valorá el esfuerzo de tu repartidor” (Value your driver’s effort) card with “Tu propina va directo a su bolsillo” (Your tip goes straight to their pocket) and the amounts Gs. 0, Gs. 2,000 (Suggested) and Gs. 3,000, before the payment methods" width="542" height="1116" loading="lazy" decoding="async"><span class="co-dot" data-k="1" style="left:89.7%;top:30.3%" aria-hidden="true">1</span><span class="co-dot" data-k="2" style="left:89.7%;top:34.1%" aria-hidden="true">2</span><span class="co-dot" data-k="3" style="left:92.4%;top:40.3%" aria-hidden="true">3</span><span class="co-dot" data-k="4" style="left:59.2%;top:44.3%" aria-hidden="true">4</span></div>
+              <ol class="co-list"><li class="co" data-k="1" style="--x:57%;--y:20%;--w:41%"><span class="co-n">01</span><b>From charge to recognition</b><span class="co-t">“Value your driver’s effort.”</span></li><li class="co" data-k="2" style="--x:57%;--y:38%;--w:41%"><span class="co-n">02</span><b>Transparency</b><span class="co-t">“Your tip goes straight to their pocket.”</span></li><li class="co" data-k="3" style="--x:57%;--y:56%;--w:41%"><span class="co-n">03</span><b>Amounts, not percentages</b><span class="co-t">Preferred in testing. Defined with the PM and Service Design.</span></li><li class="co" data-k="4" style="--x:57%;--y:74%;--w:41%"><span class="co-n">04</span><b>Suggest without taking away choice</b><span class="co-t">Business request: “Suggested” visible and “Gs. 0” first.</span></li></ol>
+            </figure>
+          </div>
+        </article>
+      </div>
+      </div>
+      <p class="crit-close">This way, we showed what was needed, without pulling people away from completing their order.</p>
+    </section>
+
+    <section class="chapter" id="propuesta" data-title="The proposal">
+      <header class="chapter-head"><p class="eyebrow">The proposal</p><h2 class="chapter-title">One experience, <em>different scenarios</em></h2></header>
+      <p class="lead">With the checkout redesign, we brought the essential order information together in a clear, simple experience that adapts to different shopping scenarios. This way, we guided people to review, confirm and complete their order without unnecessary friction.</p>
+      {% assign mp = site.data.projects_en | where: "slug", "monchis" | first %}
+      <div class="prop-stage prop-video" data-poster-video>
+        {% include case-screens.html project=mp inline=true %}
+        <button type="button" class="vi-play pv-play" data-pv-play aria-label="Play the full checkout walkthrough"><span aria-hidden="true"></span>Watch the full walkthrough</button>
+        <div class="pv-player" hidden>
+          <video controls playsinline preload="none" width="1920" height="1080" aria-label="Full walkthrough of the Monchis checkout">
+            <source src="/assets/video/monchis-checkout-v7.mp4" type="video/mp4">
+            Your browser can’t play this video. <a href="/assets/video/monchis-checkout-v7.mp4">Download it here</a>.
+          </video>
+        </div>
+        <noscript><p class="pv-nojs"><a href="/assets/video/monchis-checkout-v7.mp4">Watch the full checkout walkthrough</a></p></noscript>
+      </div>
+    </section>
+
+    <section class="chapter chapter--impact" id="impacto" data-title="Impact">
+      <header class="chapter-head"><p class="eyebrow">Impact</p><h2 class="chapter-title">Design that <em>delivers results</em></h2></header>
+      <p class="lead">The design decisions helped improve the shopping experience, reduce operational friction and move business goals forward.</p>
+
+      <div class="imp-metrics">
+        <dl class="imp-kpis">
+          <div class="imp-kpi" data-reveal><dt class="imp-num"><span class="sr-only">dropped to 5%</span><span class="imp-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3.5v16.5M5 13.5l7 7 7-7"/></svg></span><span class="imp-fig" aria-hidden="true"><span class="imp-val" data-count="5" data-from="93">5</span><small>%</small></span></dt><dd>Contact Rate due to address errors.</dd></div>
+          <div class="imp-kpi" data-reveal style="--d:1"><dt class="imp-num"><span class="sr-only">rose to 98%</span><span class="imp-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 20.5V4M5 10.5l7-7 7 7"/></svg></span><span class="imp-fig" aria-hidden="true"><span class="imp-val" data-count="98">98</span><small>%</small></span></dt><dd>Successful deliveries on the first attempt.</dd></div>
+        </dl>
+        <p class="imp-src">Results of a broader address-improvement initiative, which included changes across different stages of the experience, beyond the checkout.</p>
+      </div>
+
+      <div class="imp-more">
+        <ol class="imp-cards">
+          <li data-reveal class="imp-card--label"><h4 class="imp-eyebrow">More completed orders</h4><p>Lower checkout abandonment.</p></li>
+          <li data-reveal style="--d:1" class="imp-card--label"><h4 class="imp-eyebrow">Fewer lost orders</h4><p>Less of the friction that led to canceled and lost orders.</p></li>
+          <li data-reveal style="--d:2" class="imp-card--label"><h4 class="imp-eyebrow">More visible coupons</h4><p>Clearer benefits, terms and discounts throughout the purchase.</p></li>
+        </ol>
+      </div>
+
+      <aside class="imp-note" aria-label="Tips implementation status">
+        <p class="imp-note-title">Tips · Designed and handed off to development</p>
+        <p>The tipping proposal was designed, tested, iterated and handed off to development. However, it didn’t make it to production because Monchis ceased operations. That’s why we don’t have post-launch impact metrics.</p>
+      </aside>
+    </section>
+
+  </div>
+</div>

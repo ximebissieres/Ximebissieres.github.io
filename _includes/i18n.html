@@ -1,0 +1,21 @@
+{%- comment -%}
+  Idioma de la página (front matter `lang: en`; por defecto español).
+  Define: L (es|en), H (textos de la home), PR (proyectos), U (textos de interfaz),
+  HOME (inicio del idioma), PB (base de las páginas de proyecto) y las URLs
+  equivalentes en cada idioma (URL_ES / URL_EN) para el selector de idioma.
+{%- endcomment -%}
+{%- assign L = page.lang | default: "es" -%}
+{%- if L == "en" -%}
+  {%- assign H = site.data.home_en -%}{%- assign PR = site.data.projects_en -%}
+  {%- assign HOME = "/en/" -%}{%- assign PB = "/en/projects/" -%}
+{%- else -%}
+  {%- assign H = site.data.home -%}{%- assign PR = site.data.projects -%}
+  {%- assign HOME = "/" -%}{%- assign PB = "/proyectos/" -%}
+{%- endif -%}
+{%- assign U = site.data.ui[L] -%}
+{%- if page.slug -%}
+  {%- capture URL_ES %}/proyectos/{{ page.slug }}/{% endcapture -%}
+  {%- capture URL_EN %}/en/projects/{{ page.slug }}/{% endcapture -%}
+{%- else -%}
+  {%- assign URL_ES = "/" -%}{%- assign URL_EN = "/en/" -%}
+{%- endif -%}
