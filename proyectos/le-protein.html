@@ -1,0 +1,137 @@
+---
+layout: project
+body_class: is-project
+slug: le-protein
+title: Le Protein · Del código al diseño
+permalink: /proyectos/le-protein/
+description: Cómo construí Le Protein con IA y cómo usarlo se volvió mi proceso de diseño.
+summary: Le Protein nació de una necesidad personal y la construí con Claude Code. Usarla se volvió el proceso de diseño.
+---
+{%- comment -%}
+  Caso Le Protein. Fuente: historial del repositorio ximebissieres/Le-protein
+  (167 commits, 4 may → 24 oct 2026). No hay métricas de uso ni usuarios
+  externos: no se publican resultados de negocio. Las capturas son de la app
+  real en distintos commits, con datos de ejemplo.
+{%- endcomment -%}
+<section class="overview" aria-label="Resumen del caso">
+  <div><h2>El punto de partida</h2><p>Una necesidad propia: registrar de forma simple la proteína que comía cada día.</p></div>
+  <div><h2>Mi rol</h2><p>Diseñadora y única usuaria. Definí qué construir, lo probé usándolo y decidí qué cambiar. El código lo escribió Claude Code.</p></div>
+  <div><h2>Proceso</h2><p>Uso, observación, decisión e iteración en ciclos de minutos, con Claude Code, GitHub y Vercel.</p></div>
+  <div><h2>Resultado</h2><p>Un producto en producción que pasó de registrar proteína a ordenar macros, porciones y despensa.</p></div>
+</section>
+
+<div class="case-body">
+  <nav class="toc" aria-label="Etapas del caso"><p class="eyebrow">Recorrido del proyecto</p><ol></ol></nav>
+  <div class="chapters chapters--si chapters--lp">
+
+    <section class="chapter" id="el-origen" data-title="El origen">
+      <header class="chapter-head"><p class="eyebrow">El origen</p><h2 class="chapter-title">Un dolor propio, <em>sin research previo</em></h2></header>
+      <p class="lead">Le Protein nació de una necesidad personal: llevar la cuenta de la proteína que comía cada día. No partí con research, personas ni wireframes. El primer paso fue construir algo que yo misma usaría.</p>
+      <p class="lead">Con Claude Code, GitHub y Vercel, la primera versión estuvo publicada la misma noche en que empecé. Desde ahí, usar la app se volvió parte del proceso de diseño.</p>
+
+      <div class="lp-flows">
+        <div class="lp-flow is-old">
+          <p class="lp-flow-label">Proceso tradicional</p>
+          <ol><li>Research</li><li>Personas</li><li>Journeys</li><li>Wireframes</li><li>UI</li><li>Desarrollo</li></ol>
+        </div>
+        <div class="lp-flow is-new">
+          <p class="lp-flow-label">Cómo nació Le Protein</p>
+          <ol><li>Necesidad</li><li>Idea</li><li>IA</li><li>Código</li><li>Publicar</li><li>Usar</li><li>Ajustar</li><li class="lp-loop">Publicar de nuevo</li></ol>
+        </div>
+      </div>
+
+      <dl class="lp-stats">
+        <div data-reveal><dt>167</dt><dd>commits, todos hechos con Claude Code.</dd></div>
+        <div data-reveal style="--d:1"><dt>8</dt><dd>días de trabajo, en dos rachas: mayo y octubre.</dd></div>
+        <div data-reveal style="--d:2"><dt>4</dt><dd>reversiones explícitas: probar y volver atrás sin costo.</dd></div>
+        <div data-reveal style="--d:3"><dt>1</dt><dd>usuaria: yo.</dd></div>
+      </dl>
+      <div class="lp-chart-wrap">
+        <p class="lp-chart-title">Commits por día</p>
+        {% include lp-chart.html gap="5 meses sin commits" aria="Commits por día: 19 el 4 de mayo, 39 el 5 de mayo, 6 el 6 de mayo y 33 el 9 de mayo; después de 5 meses sin commits, 27 el 21 de octubre, 11 el 22, 25 el 23 y 7 el 24 de octubre." %}
+      </div>
+    </section>
+
+    <section class="chapter" id="el-metodo" data-title="El método">
+      <header class="chapter-head"><p class="eyebrow">El método</p><h2 class="chapter-title">La IA acortó la distancia, <em>no las decisiones</em></h2></header>
+      <p class="lead">Todo el código lo escribió Claude Code, en una misma sesión de trabajo. Mi parte fue decidir qué construir, usarlo en mi día a día y volver con el siguiente cambio.</p>
+      <ol class="lp-loop-strip" aria-label="Ciclo de trabajo">
+        <li>Idea</li><li>Prototipo</li><li>Código</li><li>Producto publicado</li><li>Uso</li><li>Ajuste</li>
+      </ol>
+      <div class="lp-split">
+        <div class="lp-col">
+          <p class="lp-col-label">Lo que aceleró la IA</p>
+          <ul class="ex-list">
+            <li>Pasar de una idea a una versión publicada en minutos.</li>
+            <li>Probar variantes y revertirlas sin costo.</li>
+            <li>Resolver lo técnico: base de datos, la integración con USDA FoodData Central y los ajustes para iOS.</li>
+          </ul>
+        </div>
+        <div class="lp-col is-design">
+          <p class="lp-col-label">Lo que siguió siendo diseño</p>
+          <ul class="ex-list">
+            <li>Decidir qué entraba y qué salía del producto.</li>
+            <li>Elegir entre variantes de una misma pantalla.</li>
+            <li>Definir el modelo mental: porciones, unidades y equivalencias.</li>
+            <li>Detectar fricciones al usarla: hojas superpuestas, toques accidentales al hacer scroll, el teclado del celular.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="la-evolucion" data-title="La evolución">
+      <header class="chapter-head"><p class="eyebrow">La evolución</p><h2 class="chapter-title">Una pantalla, <em>cuatro momentos</em></h2></header>
+      <p class="lead">La pantalla de inicio en cuatro puntos del historial. Son capturas de la app real en cada versión, con datos de ejemplo.</p>
+      <ol class="lp-evo">
+        <li data-reveal><img src="/assets/img/le-protein-v1-gramos.webp" alt="Primera versión: anillo de progreso verde con 69,9 de 110 g y la lista de alimentos del día" width="610" height="1285" loading="lazy" decoding="async"><p><b>4 may</b> Primer commit: la meta en gramos.</p></li>
+        <li data-reveal style="--d:1"><img src="/assets/img/le-protein-v2-porciones.webp" alt="Segunda versión: anillo con 3 de 4,5 porciones, calendario semanal, accesos rápidos y comidas del día" width="610" height="1285" loading="lazy" decoding="async"><p><b>5 may</b> La unidad pasa a ser la porción.</p></li>
+        <li data-reveal style="--d:2"><img src="/assets/img/le-protein-v3-mayo.webp" alt="Tercera versión en magenta: progreso de 3 de 4,5 porciones y la sugerencia «1 porción de Pollo» en una misma tarjeta" width="610" height="1285" loading="lazy" decoding="async"><p><b>9 may</b> Progreso y sugerencia en una tarjeta.</p></li>
+        <li data-reveal style="--d:3"><img src="/assets/img/le-protein-hero-telefono.webp" alt="Versión actual: calorías arriba y proteína, carbohidratos y grasas en tres columnas, con la sugerencia para el almuerzo" width="820" height="1728" loading="lazy" decoding="async"><p><b>24 oct</b> Proteína, carbohidratos, grasas y calorías.</p></li>
+      </ol>
+
+      <div class="si-block">
+        <h3 class="si-sub">Tres preguntas a las que volví</h3>
+        <div class="lp-story">
+          <div class="lp-story-text">
+            <p class="si-ins-label">01 / Del gramo a la porción</p>
+            <h4>¿Cómo traducir una porción a lo que hay en el plato?</h4>
+            <p>Al día siguiente del primer commit, la meta pasó de gramos a porciones. Después vinieron el redondeo, el registro en unidades reales («×2 huevos»), las equivalencias en toda la app y una calculadora de porciones: al menos seis iteraciones sobre la misma pregunta, entre mayo y octubre.</p>
+          </div>
+          <div class="lp-story-media">
+            <img src="/assets/img/le-protein-calculadora.webp" alt="Calculadora de porciones: 300 g de pollo equivalen a 3 porciones del alimento, 93 g de proteína y 3,5 porciones del plan" width="610" height="1285" loading="lazy" decoding="async">
+            <img src="/assets/img/le-protein-registro.webp" alt="Hoja de registro de Pollo: 1 porción de 100 g, comida a elegir y resumen de proteína, grasas y calorías" width="610" height="1285" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <ol class="si-insights lp-insights">
+          <li data-reveal><p class="si-ins-label">02 / Qué manda en el inicio</p><h4>Una tarjeta que tuvo que elegir.</h4><p>En mayo, el progreso y la sugerencia terminaron en una sola tarjeta, después de dos versiones revertidas. En octubre, al sumar macros, la pregunta volvió: probé tres versiones de la tarjeta resumen en ocho minutos.</p></li>
+          <li data-reveal style="--d:1"><p class="si-ins-label">03 / Una sola hoja</p><h4>Registrar sin hojas superpuestas.</h4><p>Al registrar comida para más de una persona se abrían dos hojas, una sobre otra. Lo resolví en tres cambios, hasta que todo el registro pasó por una sola hoja.</p></li>
+          <li data-reveal style="--d:2"><p class="si-ins-label">04 / De registrar a tener</p><h4>La despensa como parte del ciclo.</h4><p>La despensa calcula para cuántos días alcanza lo que tienes, se descuenta al registrar y alimenta la lista de compras y las sugerencias del inicio.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="chapter" id="lo-que-saque" data-title="Lo que saqué">
+      <header class="chapter-head"><p class="eyebrow">Lo que saqué</p><h2 class="chapter-title">Construir era fácil. <em>Decidir qué quedaba, no</em></h2></header>
+      <p class="lead">Con la IA, agregar una funcionalidad tomaba minutos. Por eso, una parte importante del diseño fue sacar cosas.</p>
+      <ul class="lp-removed">
+        <li data-reveal><b>Métricas e insights automáticos</b><span>Construida el 5 de mayo · fuera del menú el 21 de octubre</span></li>
+        <li data-reveal style="--d:1"><b>Favoritos con arrastrar y soltar</b><span>Construidos el 4 de mayo · fuera del inicio el 21 de octubre</span></li>
+        <li data-reveal style="--d:2"><b>Distribución por comidas en el onboarding</b><span>Agregada el 5 de mayo · retirada al día siguiente</span></li>
+        <li data-reveal style="--d:3"><b>Paletas de color alternativas</b><span>Probadas en mayo y octubre · revertidas en minutos</span></li>
+      </ul>
+      <p class="imp-src">El código de métricas y favoritos sigue en el repositorio: se construyó, se probó y se retiró de la interfaz.</p>
+    </section>
+
+    <section class="chapter" id="aprendizaje" data-title="Aprendizaje">
+      <header class="chapter-head"><p class="eyebrow">Aprendizaje</p><h2 class="chapter-title">Primero el código, <em>después el diseño</em></h2></header>
+      <p class="si-key" data-reveal>La IA hizo que construir fuera más rápido. No hizo que decidir fuera más fácil.</p>
+      <p class="lead">En un proceso tradicional, el diseño ocurre antes del código. Aquí fue al revés: el código llegó primero, y el diseño apareció al usar el producto, notar fricciones y decidir qué cambiar.</p>
+      <aside class="imp-note" aria-label="Alcance del proyecto">
+        <p class="imp-note-title">Alcance · Proyecto personal</p>
+        <p>Le Protein tiene una sola usuaria: yo. No hay métricas de uso, research externo ni validación con otras personas. Este caso muestra un proceso de decisión, no resultados de negocio.</p>
+      </aside>
+      <p><a class="btn" href="https://le-protein.vercel.app" target="_blank" rel="noopener">Ver la app en vivo <span class="arr" aria-hidden="true">↗</span></a></p>
+    </section>
+
+  </div>
+</div>

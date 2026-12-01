@@ -1,0 +1,20 @@
+{%- comment -%} Ritmo de commits por día (datos reales del repositorio de Le Protein). Parámetro: gap (texto del tramo sin commits). {%- endcomment -%}
+<div class="lp-chart" role="img" aria-label="{{ include.aria }}">
+  <div class="lp-chart-group">
+    <ol class="lp-bars">
+      <li style="--v:19"><span>19</span><b>{% if include.en %}May 4{% else %}4 may{% endif %}</b></li>
+      <li style="--v:39"><span>39</span><b>{% if include.en %}May 5{% else %}5 may{% endif %}</b></li>
+      <li style="--v:6"><span>6</span><b>{% if include.en %}May 6{% else %}6 may{% endif %}</b></li>
+      <li style="--v:33"><span>33</span><b>{% if include.en %}May 9{% else %}9 may{% endif %}</b></li>
+    </ol>
+  </div>
+  <p class="lp-chart-gap"><span>{{ include.gap }}</span></p>
+  <div class="lp-chart-group">
+    <ol class="lp-bars">
+      <li style="--v:27"><span>27</span><b>{% if include.en %}Oct 21{% else %}21 oct{% endif %}</b></li>
+      <li style="--v:11"><span>11</span><b>{% if include.en %}Oct 22{% else %}22 oct{% endif %}</b></li>
+      <li style="--v:25"><span>25</span><b>{% if include.en %}Oct 23{% else %}23 oct{% endif %}</b></li>
+      <li style="--v:7"><span>7</span><b>{% if include.en %}Oct 24{% else %}24 oct{% endif %}</b></li>
+    </ol>
+  </div>
+</div>
