@@ -3275,3 +3275,15 @@ html.brush-js .imp-kpi .imp-fig { transition: background-size 1s var(--ease) cal
 .lp-flow li + li::before { position: absolute; left: -22px; top: 50%; transform: translateY(-50%); margin: 0; }
 .lp-flows .lp-flow { column-gap: 32px; }
 @media (max-width: 719px) { .lp-flow { padding-left: 30px; } .lp-flow-label { margin-left: -12px; } .lp-flow ol { column-gap: 28px; } .lp-flow li + li::before { left: -20px; } }
+/* Le Protein · procesos en una sola línea (escritorio): etiqueta arriba, pills a todo el ancho */
+@media (min-width: 720px) {
+  .lp-flow { grid-template-columns: 1fr; gap: 12px; padding: 16px 20px 18px; }
+  .lp-flow-label { margin: 0; }
+  .lp-flow ol { flex-wrap: nowrap; justify-content: space-between; column-gap: 18px; }
+  .lp-flow li { flex: none; padding: 5px 10px; font-size: .76rem; white-space: nowrap; }
+  .lp-flow li + li::before { left: -15px; }
+}
+@media (min-width: 720px) {
+  .lp-flow ol { --g: clamp(16px, 1.9vw, 30px); justify-content: flex-start; column-gap: var(--g); }
+  .lp-flow li + li::before { left: calc(var(--g) / -2); transform: translate(-50%, -50%); }
+}
