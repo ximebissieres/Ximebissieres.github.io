@@ -113,7 +113,7 @@
       capas:
         - { src: "/assets/img/le-protein-hero-terminal.webp", x: 20, y: 300, ancho: 900, alto: 375, prof: -8 }
         - { src: "/assets/img/le-protein-hero-telefono.webp", x: 1010, y: 30, ancho: 520, alto: 1096, prof: 14 }
-        - { src: "/assets/img/le-protein-hero-equivalencia.webp", x: 560, y: 800, ancho: 560, alto: 215, prof: 24 }
+        - { src: "/assets/img/le-protein-hero-equivalencia.webp?v=2", x: 560, y: 800, ancho: 560, alto: 234, prof: 24 }
     ocultar_imagen: true
 
 - slug: santa-isabel
