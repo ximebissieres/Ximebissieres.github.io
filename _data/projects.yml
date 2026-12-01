@@ -83,14 +83,14 @@
   sector: Proyecto personal · Vibe coding
   name: Del código al diseño
   menu: Vibe coding
-  title_html: La IA aceleró el código. *Decidir siguió siendo diseño*
+  title_html: Del prompt a una app *para registrar mi proteína*
   cover: /assets/img/le-protein-logo.webp
   cover_alt: Logo de Le Protein
   cover_position: 50% 50%
   card_cover: /assets/img/le-protein-logo.webp
   card_cover_alt: Logo de Le Protein, un brazo flexionado, sobre fondo magenta
   hero:
-    titulo: "La IA aceleró el código. // *Decidir siguió // siendo diseño*"   # *texto* = subrayado rosa · " // " = salto de línea
+    titulo: "Del prompt a una app // *para registrar mi proteína*"   # *texto* = subrayado rosa · " // " = salto de línea
     composicion:
       ancho: 1659
       alto: 1158

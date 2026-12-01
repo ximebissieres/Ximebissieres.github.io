@@ -73,14 +73,14 @@
   sector: Personal project · Vibe coding
   name: From code to design
   menu: Vibe coding
-  title_html: AI made building faster. *Deciding was still design*
+  title_html: From a prompt to an app *to track my protein*
   cover: /assets/img/le-protein-logo.webp
   cover_alt: Le Protein logo
   cover_position: 50% 50%
   card_cover: /assets/img/le-protein-logo.webp
   card_cover_alt: Le Protein logo, a flexed arm, on a magenta background
   hero:
-    titulo: "AI made building faster. // *Deciding was still // design*"
+    titulo: "From a prompt to an app // *to track my protein*"
     composicion:
       ancho: 1659
       alto: 1158
