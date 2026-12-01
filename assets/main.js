@@ -82,7 +82,7 @@
   }
 
   /* ---------- Revelado al hacer scroll (solo bloques principales) ---------- */
-  var revealEls = $$('[data-reveal], .dots, .lp-chart');
+  var revealEls = $$('[data-reveal], .dots');
   if ('IntersectionObserver' in window && !reduce) {
     var ro = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {

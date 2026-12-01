@@ -3229,25 +3229,6 @@ html.brush-js .imp-kpi .imp-fig { transition: background-size 1s var(--ease) cal
 .lp-stats dd { margin: 0; font-size: .95rem; line-height: 1.45; color: var(--muted); text-wrap: pretty; }
 @media (max-width: 719px) { .lp-stats { grid-template-columns: 1fr; } }
 
-/* Gráfico de commits por día */
-.lp-chart-wrap { display: grid; gap: 14px; padding: 20px 22px 18px; border-radius: 14px; background: var(--bg-3); }
-.lp-chart-title { margin: 0; font: 500 .74rem/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--ink); }
-.lp-chart { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: end; gap: clamp(10px, 2vw, 24px); }
-.lp-bars { list-style: none; margin: 0; padding: 0; height: 170px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: end; gap: 8px; }
-.lp-bars li { display: grid; grid-template-rows: auto 1fr auto; justify-items: center; height: 100%; gap: 6px; }
-.lp-bars li span { grid-row: 1; align-self: end; font: 500 .74rem/1 var(--mono); color: var(--ink); }
-.lp-bars li::before { content: ""; grid-row: 2; align-self: end; width: min(100%, 44px); height: calc(var(--v) / 39 * 100%); min-height: 6px; border-radius: 6px 6px 2px 2px; background: var(--ink); transform-origin: bottom; transition: transform .9s var(--ease); }
-.lp-bars li b { grid-row: 3; font: 500 .68rem/1.2 var(--mono); color: var(--muted); white-space: nowrap; }
-.js .lp-chart:not(.in) .lp-bars li::before { transform: scaleY(0); }
-.lp-chart-gap { margin: 0 0 22px; align-self: center; }
-.lp-chart-gap span { display: inline-block; padding: 4px 10px; border-radius: 999px; border: 1px dashed color-mix(in srgb, var(--ink) 35%, transparent); background: var(--bg); font: 500 .68rem/1.3 var(--mono); color: var(--ink); text-align: center; }
-@media (max-width: 599px) {
-  .lp-chart { grid-template-columns: 1fr; }
-  .lp-chart-gap { margin: 0; justify-self: center; }
-  .lp-bars { height: 130px; }
-}
-@media (prefers-reduced-motion: reduce) { .lp-bars li::before { transition: none; } }
-
 /* Ciclo de trabajo */
 .lp-loop-strip { list-style: none; margin: 0; padding: 14px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; border-block: 1px solid var(--line); }
 .lp-loop-strip li { font: 500 .82rem/1.2 var(--mono); color: var(--ink); }
