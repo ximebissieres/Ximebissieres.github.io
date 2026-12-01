@@ -3,10 +3,36 @@
 #  Visual data (images, sizes, order, wip/oculto) must match the Spanish file:
 #  if you change an image or flag there, change it here too.
 # =============================================================================
+- slug: le-protein
+  category: Vibe coding
+  teaser: An app I built with AI and designed by using it.
+  order: 1
+  company: Le Protein
+  sector: Personal project · Vibe coding
+  name: From code to design
+  menu: Vibe coding
+  title_html: AI made building faster. *Deciding was still design*
+  cover: /assets/img/le-protein-logo.webp
+  cover_alt: Le Protein logo
+  cover_position: 50% 50%
+  card_cover: /assets/img/le-protein-logo.webp
+  card_cover_alt: Le Protein logo, a flexed arm, on a magenta background
+  hero:
+    titulo: "AI made building faster. // *Deciding was still // design*"
+    composicion:
+      ancho: 1659
+      alto: 1158
+      alt: "Terminal window with real Le Protein commits, the app home on an iPhone with calories, protein, carbs and fat, and the equivalence card from the portion calculator"
+      capas:
+        - { src: "/assets/img/le-protein-hero-terminal.webp", x: 20, y: 300, ancho: 900, alto: 375, prof: -8 }
+        - { src: "/assets/img/le-protein-hero-telefono.webp", x: 1010, y: 30, ancho: 520, alto: 1096, prof: 14 }
+        - { src: "/assets/img/le-protein-hero-equivalencia.webp?v=2", x: 560, y: 800, ancho: 560, alto: 234, prof: 24 }
+    ocultar_imagen: true
+
 - slug: monchis
   category: Delivery App
   teaser: A checkout that helps people complete their purchase, without adding friction.
-  order: 1
+  order: 2
   company: Monchis
   sector: Delivery App · Paraguay
   name: Pay without surprises
@@ -64,10 +90,11 @@
       etiqueta: Scheduled order
       ancho: 923
       alto: 2000
+
 - slug: latam
   category: Airline
   teaser: Flights, hotels and packages in one landing, without sidelining flights.
-  order: 2
+  order: 3
   company: LATAM Airlines
   sector: Airline · Web
   name: Multi-product landing
@@ -79,31 +106,7 @@
   card_cover: /assets/img/latam-logo.webp
   card_cover_alt: LATAM Airlines logo on a dark blue background
   hero_layout: navegador
-- slug: le-protein
-  category: Vibe coding
-  teaser: An app I built with AI and designed by using it.
-  order: 3
-  company: Le Protein
-  sector: Personal project · Vibe coding
-  name: From code to design
-  menu: Vibe coding
-  title_html: AI made building faster. *Deciding was still design*
-  cover: /assets/img/le-protein-logo.webp
-  cover_alt: Le Protein logo
-  cover_position: 50% 50%
-  card_cover: /assets/img/le-protein-logo.webp
-  card_cover_alt: Le Protein logo, a flexed arm, on a magenta background
-  hero:
-    titulo: "AI made building faster. // *Deciding was still // design*"
-    composicion:
-      ancho: 1659
-      alto: 1158
-      alt: "Terminal window with real Le Protein commits, the app home on an iPhone with calories, protein, carbs and fat, and the equivalence card from the portion calculator"
-      capas:
-        - { src: "/assets/img/le-protein-hero-terminal.webp", x: 20, y: 300, ancho: 900, alto: 375, prof: -8 }
-        - { src: "/assets/img/le-protein-hero-telefono.webp", x: 1010, y: 30, ancho: 520, alto: 1096, prof: 14 }
-        - { src: "/assets/img/le-protein-hero-equivalencia.webp?v=2", x: 560, y: 800, ancho: 560, alto: 234, prof: 24 }
-    ocultar_imagen: true
+
 - slug: santa-isabel
   wip: true
   category: Supermarket
@@ -123,6 +126,7 @@
     titulo: Giving *its own identity* // to an app that was // a copy of another
     imagen_pendiente: Image coming soon
     ocultar_imagen: true
+
 - slug: paris
   oculto: true
   category: Sellers

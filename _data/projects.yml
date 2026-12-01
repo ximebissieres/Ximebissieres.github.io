@@ -23,10 +23,36 @@
 #                       caso dentro de una ventana de navegador. Hoy lo usa LATAM.
 #  - slug ............. Dirección de la página (/proyectos/slug/). NO cambiar.
 # =============================================================================
+- slug: le-protein
+  category: Vibe coding
+  teaser: Una app que construí con IA y que diseñé usándola.
+  order: 1
+  company: Le Protein
+  sector: Proyecto personal · Vibe coding
+  name: Del código al diseño
+  menu: Vibe coding
+  title_html: La IA aceleró el código. *Decidir siguió siendo diseño*
+  cover: /assets/img/le-protein-logo.webp
+  cover_alt: Logo de Le Protein
+  cover_position: 50% 50%
+  card_cover: /assets/img/le-protein-logo.webp
+  card_cover_alt: Logo de Le Protein, un brazo flexionado, sobre fondo magenta
+  hero:
+    titulo: "La IA aceleró el código. // *Decidir siguió // siendo diseño*"   # *texto* = subrayado rosa · " // " = salto de línea
+    composicion:
+      ancho: 1659
+      alto: 1158
+      alt: "Ventana de terminal con commits reales de Le Protein, el inicio de la app en un iPhone con calorías, proteína, carbohidratos y grasas, y la tarjeta de equivalencias de la calculadora de porciones"
+      capas:
+        - { src: "/assets/img/le-protein-hero-terminal.webp", x: 20, y: 300, ancho: 900, alto: 375, prof: -8 }
+        - { src: "/assets/img/le-protein-hero-telefono.webp", x: 1010, y: 30, ancho: 520, alto: 1096, prof: 14 }
+        - { src: "/assets/img/le-protein-hero-equivalencia.webp?v=2", x: 560, y: 800, ancho: 560, alto: 234, prof: 24 }
+    ocultar_imagen: true
+
 - slug: monchis
   category: Delivery App
   teaser: Un checkout que ayuda a finalizar la compra, sin sumar fricción.
-  order: 1
+  order: 2
   company: Monchis
   sector: Delivery App · Paraguay
   name: Pagar sin sorpresas
@@ -78,7 +104,7 @@
 - slug: latam
   category: Aerolínea
   teaser: Vuelos, hoteles y paquetes en una landing, sin afectar vuelos.
-  order: 2
+  order: 3
   company: LATAM Airlines
   sector: Aerolínea · Web
   name: Landing multiproducto
@@ -90,31 +116,6 @@
   card_cover: /assets/img/latam-logo.webp
   card_cover_alt: Logo de LATAM Airlines sobre fondo azul oscuro
   hero_layout: navegador   # portada del caso: captura dentro de una ventana de navegador
-- slug: le-protein
-  category: Vibe coding
-  teaser: Una app que construí con IA y que diseñé usándola.
-  order: 3
-  company: Le Protein
-  sector: Proyecto personal · Vibe coding
-  name: Del código al diseño
-  menu: Vibe coding
-  title_html: La IA aceleró el código. *Decidir siguió siendo diseño*
-  cover: /assets/img/le-protein-logo.webp
-  cover_alt: Logo de Le Protein
-  cover_position: 50% 50%
-  card_cover: /assets/img/le-protein-logo.webp
-  card_cover_alt: Logo de Le Protein, un brazo flexionado, sobre fondo magenta
-  hero:
-    titulo: "La IA aceleró el código. // *Decidir siguió // siendo diseño*"   # *texto* = subrayado rosa · " // " = salto de línea
-    composicion:
-      ancho: 1659
-      alto: 1158
-      alt: "Ventana de terminal con commits reales de Le Protein, el inicio de la app en un iPhone con calorías, proteína, carbohidratos y grasas, y la tarjeta de equivalencias de la calculadora de porciones"
-      capas:
-        - { src: "/assets/img/le-protein-hero-terminal.webp", x: 20, y: 300, ancho: 900, alto: 375, prof: -8 }
-        - { src: "/assets/img/le-protein-hero-telefono.webp", x: 1010, y: 30, ancho: 520, alto: 1096, prof: 14 }
-        - { src: "/assets/img/le-protein-hero-equivalencia.webp?v=2", x: 560, y: 800, ancho: 560, alto: 234, prof: 24 }
-    ocultar_imagen: true
 
 - slug: santa-isabel
   # En progreso: en la home se ve borrosa y sin enlace, no aparece en el menú ni en
