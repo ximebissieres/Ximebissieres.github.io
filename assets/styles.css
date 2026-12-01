@@ -3269,3 +3269,9 @@ html.brush-js .imp-kpi .imp-fig { transition: background-size 1s var(--ease) cal
 .lp-removed span { font: 500 .74rem/1.4 var(--mono); letter-spacing: .02em; color: var(--muted); text-align: right; }
 @media (max-width: 599px) { .lp-removed li { grid-template-columns: 1fr; } .lp-removed span { text-align: left; } }
 .chapters--lp .lp-stats dd, .chapters--lp .lp-flow-label, .chapters--lp .lp-story-text p { margin: 0; }
+/* Le Protein · flechas fuera de las pills */
+.lp-flow ol { column-gap: 30px; row-gap: 8px; }
+.lp-flow li { position: relative; }
+.lp-flow li + li::before { position: absolute; left: -22px; top: 50%; transform: translateY(-50%); margin: 0; }
+.lp-flows .lp-flow { column-gap: 32px; }
+@media (max-width: 719px) { .lp-flow { padding-left: 30px; } .lp-flow-label { margin-left: -12px; } .lp-flow ol { column-gap: 28px; } .lp-flow li + li::before { left: -20px; } }
