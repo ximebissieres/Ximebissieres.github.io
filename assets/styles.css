@@ -3287,4 +3287,3 @@ html.brush-js .imp-kpi .imp-fig { transition: background-size 1s var(--ease) cal
   .lp-flow ol { --g: clamp(16px, 1.9vw, 30px); justify-content: flex-start; column-gap: var(--g); }
   .lp-flow li + li::before { left: calc(var(--g) / -2); transform: translate(-50%, -50%); }
 }
-.chapters--lp .lp-why { display: grid; gap: 14px; }
